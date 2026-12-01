@@ -67,10 +67,10 @@ During the training, I learned the fundamentals of frontend and backend web deve
 - Git and GitHub version control
 - Debugging and project documentation and gain practical knowledge of frontend technologies. It also encouraged me to apply my learning through the development of smart library management system.
 
-## 5. Challenges and Learning
+## Challenges and Learning
 
 During the learning process, I worked on understanding programming concepts, webpage styling and JavaScript functionality. Practicing these technologies helped me improve my coding knowledge and problem-solving skills.
 
-## 6. Conclusion
+## Conclusion
 
 This learning experience helped me understand the fundamentals of web development and gain practical knowledge of frontend technologies. It also encouraged me to apply my learning through the development of smart library management system.
