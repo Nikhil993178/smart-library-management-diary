@@ -7,70 +7,66 @@
 **Training Period:** 25 June 2026 – 25 July 2026  
 **Training Domain:** Web Development
 
+## Training Details
 
-## 1. Introduction
+- **Training Organization:** ICE Technology Lab, Patna
+- **Training Period:** 22 June 2026 – 22 July 2026
+- **Project Title:** Athenaeum – Smart Online Library Management System
+- **Technologies:** HTML, CSS, JavaScript, React, Node.js, Express.js, MongoDB
+- **Tools:** VS Code, Git, GitHub, Postman
 
-Web development is the process of creating and maintaining websites. During my learning period, I explored the fundamentals of frontend development and learned about different technologies used to design and develop websites.
+## Day-wise Short Notes
 
-The main objective was to understand HTML, CSS and JavaScript and improve my practical web development skills.
+### Week 1: Web Development Fundamentals
 
-## 2. Daily Learning Activities
-
-| Day | Activities Performed |
+| Day | Topics Covered |
 |---|---|
-| Day 1 | Introduction to web development and its basic concepts. |
-| Day 2 | Understanding frontend and backend development. |
-| Day 3 | Introduction to HTML and webpage structure. |
-| Day 4 | Practicing HTML tags, headings and paragraphs. |
-| Day 5 | Learning links, images and lists in HTML. |
-| Day 6 | Understanding HTML forms and input elements. |
-| Day 7 | Introduction to CSS and its applications. |
-| Day 8 | Practicing CSS selectors, colors and fonts. |
-| Day 9 | Learning margins, padding and borders. |
-| Day 10 | Understanding webpage layouts and styling. |
-| Day 11 | Learning Flexbox and alignment. |
-| Day 12 | Introduction to responsive web design. |
-| Day 13 | Introduction to JavaScript. |
-| Day 14 | Learning variables and data types. |
-| Day 15 | Practicing operators and conditional statements. |
-| Day 16 | Learning loops and functions. |
-| Day 17 | Understanding JavaScript events. |
-| Day 18 | Introduction to DOM manipulation. |
-| Day 19 | Practicing interactive webpage elements. |
-| Day 20 | Integrating HTML, CSS and JavaScript. |
-| Day 21 | Practicing frontend development concepts. |
-| Day 22 | Understanding website design and user interfaces. |
-| Day 23 | Revising HTML, CSS and JavaScript concepts. |
-| Day 24 | Exploring project ideas and basic planning. |
-| Day 25 | Started planning and developing smart library management. |
+| Day 1 | Introduction to web development, training objectives, and the Athenaeum project. |
+| Day 2 | HTML basics, document structure, headings, paragraphs, links, and images. |
+| Day 3 | HTML forms, input fields, tables, and semantic elements. |
+| Day 4 | CSS fundamentals, selectors, colors, fonts, and styling. |
+| Day 5 | CSS box model, Flexbox, and responsive page layouts. |
 
+### Week 2: JavaScript and Frontend Development
 
+| Day | Topics Covered |
+|---|---|
+| Day 6 | JavaScript variables, data types, operators, and functions. |
+| Day 7 | DOM manipulation, event handling, and form validation. |
+| Day 8 | Introduction to React, components, JSX, and project setup. |
+| Day 9 | React props, state, and event handling. |
+| Day 10 | Created the initial Athenaeum frontend and designed responsive pages. |
 
-## 3. Weekly Progress
+### Week 3: Backend and Database Development
 
-**Week 1:** Learned the basics of web development and HTML structure.
+| Day | Topics Covered |
+|---|---|
+| Day 11 | Introduction to Node.js and backend development. |
+| Day 12 | Express.js setup, routing, and REST API fundamentals. |
+| Day 13 | MongoDB basics, collections, documents, and database operations. |
+| Day 14 | Connected the backend with MongoDB and developed API endpoints. |
+| Day 15 | Integrated frontend and backend features and explored authentication and security. |
 
-**Week 2:** Practiced CSS styling, webpage layouts and responsive design.
+### Week 4: Project Development and Testing
 
-**Week 3:** Learned JavaScript fundamentals, functions and DOM manipulation.
+| Day | Topics Covered |
+|---|---|
+| Day 16 | Developed book catalogue and search features for Athenaeum. |
+| Day 17 | Worked on borrowing features and reading-progress tracking. |
+| Day 18 | Developed the admin dashboard and refined the user interface. |
+| Day 19 | Tested application features, debugged errors, and improved functionality. |
+| Day 20 | Reviewed the project, prepared documentation, and organized the code on GitHub. |
 
-**Week 4:** Practiced frontend integration and revised the concepts learned.
+## Project Summary
 
-**Project Progress:**Started planning and developing smart library management.
+During the training, I learned the fundamentals of frontend and backend web development and applied them to **Athenaeum – Smart Online Library Management System**. The project helped me practice building responsive interfaces, working with APIs, managing database operations, testing application features, and using GitHub for version control.
 
- ## 4. Skills Developed
+## Skills Gained
 
-- HTML and CSS fundamentals
-- JavaScript basics
-- Frontend development
-- Responsive webpage design
-- Basic debugging and problem-solving
-- Project planning
-
-## 5. Challenges and Learning
-
-During the learning process, I worked on understanding programming concepts, webpage styling and JavaScript functionality. Practicing these technologies helped me improve my coding knowledge and problem-solving skills.
-
-## 6. Conclusion
-
-This learning experience helped me understand the fundamentals of web development and gain practical knowledge of frontend technologies. It also encouraged me to apply my learning through the development of smart library management system.
+- HTML, CSS, and JavaScript
+- React frontend development
+- Node.js and Express.js backend development
+- MongoDB database operations
+- API integration and testing
+- Git and GitHub version control
+- Debugging and project documentation and gain practical knowledge of frontend technologies. It also encouraged me to apply my learning through the development of smart library management system.
