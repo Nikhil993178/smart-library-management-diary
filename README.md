@@ -76,8 +76,8 @@ During the learning process, I worked on understanding programming concepts, web
 This learning experience helped me understand the fundamentals of web development and gain practical knowledge of frontend technologies. It also encouraged me to apply my learning through the development of smart library management system.
 
 
-## PROJECT
-##Athenaeum – Smart Online Library Management System
+
+# PROJECT
 
 # Athenaeum - Smart Online Library Management System for Students (MERN Stack)
 
