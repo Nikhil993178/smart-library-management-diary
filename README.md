@@ -5,7 +5,7 @@
 **Course:** B.Tech – Computer Science & Engineering  
 **Training Organization:** A2IT InternEdge  
 **Training Period:** 25 June 2026 – 25 July 2026  
-**Training Domain:** Web Development
+**Training Domain:** Web Development.
 **Project Title:** Athenaeum – Smart Online Library Management System
 **Technologies:** HTML, CSS, JavaScript, React, Node.js, Express.js, MongoDB
 **Tools:** VS Code, Git, GitHub, Postman
