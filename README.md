@@ -1,5 +1,4 @@
-#<img width="256" height="256" alt="BackToSchoolNftGIFbypatternbase" src="https://github.com/user-attachments/assets/385def78-e7bc-4ad3-be6c-844e6e3b204c" />
-# DAILY DIARY
+## 📚📚 DAILY DIARY
 ## WEB DEVELOPMENT TRAINING
 
 **Student Name:** Nikhil Kumar  
