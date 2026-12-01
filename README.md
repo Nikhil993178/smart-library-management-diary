@@ -6,14 +6,9 @@
 **Training Organization:** A2IT InternEdge  
 **Training Period:** 25 June 2026 – 25 July 2026  
 **Training Domain:** Web Development
-
-## Training Details
-
-- **Training Organization:** ICE Technology Lab, Patna
-- **Training Period:** 22 June 2026 – 22 July 2026
-- **Project Title:** Athenaeum – Smart Online Library Management System
-- **Technologies:** HTML, CSS, JavaScript, React, Node.js, Express.js, MongoDB
-- **Tools:** VS Code, Git, GitHub, Postman
+**Project Title:** Athenaeum – Smart Online Library Management System
+**Technologies:** HTML, CSS, JavaScript, React, Node.js, Express.js, MongoDB
+**Tools:** VS Code, Git, GitHub, Postman
 
 ## Day-wise Short Notes
 
