@@ -1,3 +1,4 @@
+#<img width="256" height="256" alt="BackToSchoolNftGIFbypatternbase" src="https://github.com/user-attachments/assets/385def78-e7bc-4ad3-be6c-844e6e3b204c" />
 # DAILY DIARY
 ## WEB DEVELOPMENT TRAINING
 
@@ -78,7 +79,7 @@ This learning experience helped me understand the fundamentals of web developmen
 ---
 
 
-#💻💻 PROJECT
+## 💻💻 PROJECT
 
 # Athenaeum - Smart Online Library Management System for Students (MERN Stack)
 
