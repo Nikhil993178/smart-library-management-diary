@@ -73,8 +73,9 @@ During the learning process, I worked on understanding programming concepts, web
 
 ## Conclusion
 
-This learning experience helped me understand the fundamentals of web development and gain practical knowledge of frontend technologies. It also encouraged me to apply my learning through the development of smart library management system.--
+This learning experience helped me understand the fundamentals of web development and gain practical knowledge of frontend technologies. It also encouraged me to apply my learning through the development of smart library management system.
 
+---
 
 
 # PROJECT
